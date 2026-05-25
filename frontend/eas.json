@@ -1,0 +1,33 @@
+{
+  "cli": {
+    "version": ">= 13.2.0",
+    "appVersionSource": "remote"
+  },
+  "build": {
+    "preview": {
+      "distribution": "internal",
+      "env": {
+        "EXPO_PUBLIC_SUPABASE_URL": "https://vluirxcwynxwvmniiryd.supabase.co",
+        "EXPO_PUBLIC_SUPABASE_ANON_KEY": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InZsdWlyeGN3eW54d3ZtbmlpcnlkIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzUzODIzMzAsImV4cCI6MjA5MDk1ODMzMH0.qtb2oYfOebx4vr4fAcjK-AaTpw_n_9jihdK0T_oZ9gc",
+        "EXPO_PUBLIC_CLOUDINARY_CLOUD_NAME": "dmt7hgyqz",
+        "EXPO_PUBLIC_CLOUDINARY_API_KEY": "724874843562173",
+        "EXPO_PUBLIC_CLOUDINARY_UPLOAD_PRESET": "cheflink_unsigned",
+        "EXPO_PUBLIC_RAZORPAY_KEY_ID": "rzp_test_SZnoOetQP0PgP2"
+      },
+      "android": {
+        "buildType": "apk"
+      },
+      "ios": {
+        "simulator": false
+      }
+    },
+    "production": {
+      "android": {
+        "buildType": "app-bundle"
+      }
+    }
+  },
+  "submit": {
+    "production": {}
+  }
+}

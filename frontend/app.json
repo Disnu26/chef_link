@@ -1,0 +1,80 @@
+{
+  "expo": {
+    "name": "ChefLink",
+    "slug": "cheflink",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "scheme": "cheflink",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/images/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#FFF7E8"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.cheflink.app",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "ChefLink uses your location to show chefs near you.",
+        "NSCameraUsageDescription": "ChefLink uses your camera to capture dish photos and ChefReels.",
+        "NSPhotoLibraryUsageDescription": "ChefLink accesses your photos to upload dish images."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/adaptive-icon.png",
+        "backgroundColor": "#FFF7E8"
+      },
+      "config": {
+        "googleMaps": {
+          "apiKey": "AIzaSyCfv0Z4BxSGSvx04NVGX6P3aU4iPmNoj7o"
+        }
+      },
+      "package": "com.cheflink.app",
+      "permissions": [
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION",
+        "CAMERA",
+        "READ_EXTERNAL_STORAGE",
+        "WRITE_EXTERNAL_STORAGE",
+        "android.permission.ACCESS_COARSE_LOCATION",
+        "android.permission.ACCESS_FINE_LOCATION"
+      ]
+    },
+    "web": {
+      "bundler": "metro",
+      "favicon": "./assets/images/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-font",
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "ChefLink uses your location to show chefs near you."
+        }
+      ],
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/images/notification-icon.png",
+          "color": "#E8821C"
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "86eb5358-2815-4149-931e-00a26f2df4d7"
+      }
+    },
+    "owner": "disnu26"
+  }
+}

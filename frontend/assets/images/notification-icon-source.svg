@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="60 80 200 200">
+  <!-- Notification icon: white C-spoon mark on transparent background -->
+  <path d="M 195 125 A 62 62 0 1 0 195 235" stroke="#FFFFFF" stroke-width="22" stroke-linecap="round" fill="none"/>
+  <line x1="195" y1="138" x2="195" y2="222" stroke="#FFFFFF" stroke-width="14" stroke-linecap="round"/>
+  <line x1="195" y1="222" x2="218" y2="222" stroke="#FFFFFF" stroke-width="14" stroke-linecap="round"/>
+  <circle cx="218" cy="222" r="8" fill="#FFFFFF"/>
+  <ellipse cx="133" cy="180" r="18" fill="#FFFFFF"/>
+</svg>
